@@ -1,3 +1,3 @@
-i dont do much anymore
+aspiring cybersecurity student, surface-level linux enjoyer, and a lot of other things
 
-if you need me: `me` at `til.pm`
+yell at me: `me` at `til.pm`
