@@ -1,3 +1,5 @@
-aspiring cybersecurity student, surface-level linux enjoyer, and a lot of other things
+aspiring cybersecurity student (nctc '26), avid linux enjoyer of many flavors since 2015
 
-yell at me: `me` at `til.pm`
+i enjoy frontend dev (mostly vue.js) and using my strengths for good causes
+
+questions, comments, or concerns: `me` at `til.pm`
